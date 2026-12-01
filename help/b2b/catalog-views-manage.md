@@ -3,6 +3,7 @@ title: Gerenciar configuração de exibição do catálogo
 description: Saiba como revisar as exibições de catálogo do Adobe Commerce Optimizer criadas para catálogos compartilhados B2B e atribuir as chaves de acesso restrito que os protegem.
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,16 +34,16 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # Gerenciar configuração de exibição de catálogo
 
 >[!NOTE]
 >
->Este tópico descreve a implementação da exibição de catálogo para implantações do Commerce usando o Adobe Commerce Optimizer Connector para B2B. Se você estiver usando o Adobe Commerce as a Cloud Service com os Serviços de merchandising e o modelo de dados de catálogo combinável (CCDM), consulte a configuração [Exibições de catálogo](../optimizer/setup/catalog-view.md) no _Guia dos Serviços de merchandising com o CCDM_.
+>Este tópico descreve a implementação da exibição de catálogo para implantações do Commerce usando o Adobe Commerce Optimizer Connector para B2B. Se você estiver usando o Adobe Commerce as a Cloud Service com Serviços de Merchandising e o modelo de dados de catálogo combinável (CCDM), consulte [Gerenciar exibições de catálogo para Catálogos compartilhados B2B](../optimizer/setup/catalog-view.md#b2b-catalog-views) no _Guia dos Serviços de Merchandising com o CCDM_.
 
 Com a extensão [!DNL Adobe Commerce Optimizer Connector for B2B] instalada, a página Exibições de Catálogo lista as [!DNL Adobe Commerce Optimizer] [projeções de exibição de catálogo](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"} criadas para o catálogo compartilhado personalizado.  Uma _projeção_ é a exibição de catálogo criada quando o conector sincroniza os dados de catálogo compartilhado com [!DNL Adobe Commerce Optimizer]. O conector cria uma projeção separada para cada exibição de loja no catálogo compartilhado, de modo que um catálogo compartilhado pode ter várias exibições de catálogo. Nas experiências da loja, essas exibições de catálogo são acessíveis somente para empresas atribuídas ao catálogo compartilhado associado.
 

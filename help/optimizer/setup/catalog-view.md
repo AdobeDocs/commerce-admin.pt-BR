@@ -1,9 +1,9 @@
 ---
 title: Exibições do catálogo
-description: Saiba o que são exibições de catálogo e como criá-las para organizar o catálogo de produtos por estrutura de negócios, políticas e preços.
+description: Saiba o que são exibições de catálogo e como criá-las para projetos B2C e B2B para organizar o catálogo de produtos por estrutura de negócios, políticas e preços.
 role: Admin, Developer
 recommendations: noCatalog
-badgeSaas: label="Somente SaaS" type="Positive" url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplicável a instâncias do Adobe Commerce as a Cloud Service provisionadas apenas com CCDM (infraestrutura SaaS gerenciada pela Adobe)."
+badgeSaas: label="Somente SaaS" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplicável a instâncias do Adobe Commerce as a Cloud Service provisionadas apenas com CCDM (infraestrutura SaaS gerenciada pela Adobe)."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -72,9 +72,9 @@ Use esse workflow quando a implementação B2C exigir que as exibições de cat�
 1. Associe os catálogos de preços relevantes à exibição de catálogo [configurando a disponibilidade do catálogo de preços](pricebooks.md).
 1. Crie a exibição do catálogo.
 
-## Visualizações de catálogo B2B
+## Gerenciar exibições de catálogo para catálogos compartilhados B2B
 
-Para implementações B2B, a sincronização nativa gera exibições de catálogo, políticas e catálogos de preços da configuração B2B no Commerce Foundation. Gerencie o catálogo B2B subjacente e os relacionamentos da empresa no Commerce Foundation em vez de criar manualmente estruturas duplicadas no CCDM.
+Para implementações B2B, a sincronização nativa gera exibições de catálogo, políticas e catálogos de preços da empresa B2B e configuração de catálogo compartilhado no Commerce Foundation. Gerencie o catálogo B2B subjacente e os relacionamentos da empresa no Commerce Foundation em vez de criar manualmente estruturas duplicadas no CCDM.
 
 Para obter instruções de configuração, consulte [Criar um catálogo compartilhado](../../b2b/catalog-shared-create.md) e [Atribuir empresas a um catálogo compartilhado](../../b2b/catalog-shared-assign-companies.md).
 
@@ -127,7 +127,7 @@ Para implementações B2B, confirme também se as estruturas de catálogo gerada
 
 ## Conteúdo relacionado
 
-- [Introdução ao Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/commerce/cloud-service/getting-started)
+- [Introdução ao Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/getting-started)
 - [Visão geral do catálogo compartilhado B2B do Adobe Commerce](../../b2b/catalog-shared.md)
-- [Notas de versão do Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/commerce/cloud-service/release-notes)
+- [Notas de versão do Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes)
 - [Sincronização do catálogo](data-sync.md)

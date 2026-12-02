@@ -2,8 +2,8 @@
 title: Gerenciar configuração de exibição do catálogo
 description: Saiba como revisar as exibições de catálogo do Adobe Commerce Optimizer criadas para catálogos compartilhados B2B e atribuir as chaves de acesso restrito que os protegem.
 feature: B2B, Companies, Catalog Management
-last-update: 2026-11-11
-badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
+last-update: 2026-12-01
+badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -34,7 +34,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
+source-git-commit: 730d8ced2b31e7fee8865f93911a37a990b4a425
 workflow-type: tm+mt
 source-wordcount: '443'
 ht-degree: 0%
@@ -69,7 +69,7 @@ O conector protege as exibições de catálogo com chaves de acesso restritas. A
 
 Para configurar a duração do token ou desabilitar a emissão de token, consulte [Serviços > Exibição do Catálogo ACO](/help/configuration-reference/services/aco-catalog-view.md).
 
-Você pode revisar essas exibições de catálogo e gerenciar suas chaves atribuídas a partir da guia _[!UICONTROL Catalog Views]_&#x200B;do catálogo compartilhado ou da seção&#x200B;_[!UICONTROL Catalog Views]_ da empresa associada - ambas listam as mesmas exibições de catálogo e atribuições de chave atuais. Consulte [Editar chaves de acesso restrito](#edit-restricted-access-keys) para obter o caminho de navegação exato de cada local.
+Você pode revisar essas exibições de catálogo e gerenciar suas chaves atribuídas a partir da guia _[!UICONTROL Catalog Views]_do catálogo compartilhado ou da seção_[!UICONTROL Catalog Views]_ da empresa associada - ambas listam as mesmas exibições de catálogo e atribuições de chave atuais. Consulte [Editar chaves de acesso restrito](#edit-restricted-access-keys) para obter o caminho de navegação exato de cada local.
 
 Para monitorar a sincronização de dados do catálogo compartilhado com [!DNL Adobe Commerce Optimizer], consulte [Monitoramento do status de sincronização da exibição do catálogo](/help/systems/catalog-view-sync-status.md).
 

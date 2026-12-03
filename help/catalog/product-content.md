@@ -29,18 +29,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '325'
+source-wordcount: '302'
 ht-degree: 0%
 ---
 # Configurações do produto - [!UICONTROL Content]
 
 A seção _[!UICONTROL Content]_&#x200B;é usada para inserir e editar a descrição principal do produto que aparece na página do produto. A descrição curta pode ser usada na maioria dos feeds RSS e também pode aparecer em listagens de catálogo, dependendo do [tema](../content-design/themes.md).
-
->[!NOTE]
->
->O enriquecimento do catálogo pode aplicar as atualizações sugeridas pela IA ao nome do produto e à descrição longa nesta seção. Para obter mais informações, consulte [Enriquecimento do catálogo](catalog-enrichment.md).
 
 ## Adicionar a descrição do produto em [!DNL Page Builder]
 

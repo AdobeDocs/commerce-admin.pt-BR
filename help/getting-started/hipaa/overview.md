@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: 2658
+source-wordcount: '2660'
 ht-degree: 1%
-
 ---
-
 # Disponibilidade para HIPAA no Adobe Commerce
 
 {{ee-feature}}
@@ -354,4 +352,4 @@ Os recursos a seguir são desativados por padrão no módulo de preparação par
 
 - **[Configuração do serviço Relatórios Avançados](../../getting-started/business-intelligence.md)**—Esta configuração está desabilitada para impedir que o PHI seja usado para análise e relatórios.
 
-- **[Enriquecimento do catálogo](../../catalog/catalog-enrichment.md)** — este recurso está desabilitado porque depende de serviços de IA não prontos para HIPAA ([!DNL Commerce Catalog Agent] e [!DNL Adobe LLM Optimizer]) que analisam sinais de vitrine e catálogo fora do limite pronto para HIPAA. A ativação desse recurso poderia expor as PHI a sistemas que não estão cobertos pelos serviços prontos para HIPAA da Adobe.
+- **[Enriquecimento de catálogo e PDP](../../ai-product-discovery/guide-overview.md)**—Este recurso está desabilitado porque depende de serviços de IA não prontos para HIPAA ([!DNL Commerce Catalog Agent] e [!DNL Adobe Brand Visibility]) que analisam sinais de vitrine e catálogo fora do limite pronto para HIPAA. A ativação desse recurso poderia expor as PHI a sistemas que não estão cobertos pelos serviços prontos para HIPAA da Adobe.

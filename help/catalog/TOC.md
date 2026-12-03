@@ -4,9 +4,9 @@ user-guide-description: Informações abrangentes sobre recursos de gerenciament
 breadcrumb-title: Gerenciamento de catálogo
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 58face244f8963cdd5eb8da355f60c34e223b591
+source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
 workflow-type: tm+mt
-source-wordcount: '252'
+source-wordcount: '250'
 ht-degree: 1%
 ---
 
@@ -87,7 +87,6 @@ ht-degree: 1%
     + [Design](settings-advanced-design.md)
     + [Configurações Automáticas](product-autosettings.md)
     + [Opções de presente](product-gift-options.md)
-    + [Enriquecimento do catálogo](catalog-enrichment.md)
 + Atributos do produto {#product-attributes}
   + [Visão geral dos atributos](product-attributes.md)
   + [Tipo de entrada de atributo](attributes-input-types.md)

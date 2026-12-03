@@ -34,18 +34,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '467'
 ht-degree: 0%
 ---
 # Espaço de trabalho do produto
 
 O espaço de trabalho do produto é basicamente o mesmo para todos os tipos de produto, embora a seleção de campos mude dependendo do conjunto de atributos usado. Os atributos do produto estão na parte superior do formulário, seguidos por seções expansíveis de informações do produto. Quando um novo produto é salvo pela primeira vez, o seletor _[!UICONTROL Store View]_&#x200B;aparece no canto superior esquerdo do formulário.
-
->[!NOTE]
->
->As atualizações de enriquecimento do catálogo aplicadas aparecem no nome do produto na parte superior do formulário e na seção **[!UICONTROL Content]**. Para obter mais informações, consulte [Enriquecimento do catálogo](catalog-enrichment.md).
 
 ![Espaço de trabalho do produto](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 

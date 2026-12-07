@@ -21,7 +21,7 @@ A descoberta de produtos é a forma como os compradores encontram e avaliam os p
 
 Assista ao vídeo a seguir para saber por que a descoberta de produtos é importante e como você pode usar o Adobe Commerce para melhorar como os agentes de IA acessam, compreendem e combinam produtos à intenção do comprador.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492327?captions=por_br)
 
 Os compradores geralmente descrevem uma necessidade, uso ou preferência em vez de procurar um nome de produto ou atributo técnico exato. Para corresponder essas solicitações aos produtos relevantes, os agentes de IA precisam de informações sobre os produtos estruturadas e relevantes para os compradores.
 

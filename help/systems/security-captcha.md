@@ -4,7 +4,7 @@ description: Saiba como configurar o CAPTCHA para acesso de Administrador e vár
 exl-id: b2867ad5-7d48-4e9f-b84e-3cf0a14ec16f
 role: Admin
 feature: Configuration, Security
-badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
+badgePaas: label="Somente PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente a projetos do Adobe Commerce na nuvem (infraestrutura do PaaS gerenciada pela Adobe) e a projetos locais."
 TQID: https://experienceleague.adobe.com/w7DLKLlK4MsGrK9kOw3-dsgEUqsGhszgjiZ7F9Vr0ak
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
 workflow-type: tm+mt
-source-wordcount: 992
+source-wordcount: '992'
 ht-degree: 0%
-
 ---
-
 # CAPTCHA
 
 Um CAPTCHA é um dispositivo visual que garante que um ser humano, em vez de um computador (ou &quot;bot&quot;), esteja interagindo com o site. CAPTCHA é o acrônimo de _Completely Automated Public Turing test to tell Computers and Humans Apart_ (Teste de Turing público completamente automatizado para diferenciar computadores e humanos). Ele pode ser usado para acesso de Administrador e várias ações de loja iniciadas por clientes registrados. O Adobe Commerce e o Magento Open Source oferecem suporte ao CAPTCHA padrão descrito neste tópico e ao [Google reCAPTCHA](security-google-recaptcha.md).
@@ -75,15 +73,15 @@ Para obter um nível extra de segurança, você pode adicionar um CAPTCHA à pá
 
      Para adicionar sua própria fonte, o arquivo de fonte deve residir no mesmo diretório de sua instalação do Commerce e deve ser declarado no arquivo `config.xml` do módulo Captcha em `app/code/Magento/Captcha/etc`.
 
-   - Selecione qualquer um dos **[!UICONTROL Forms]** a seguir em que CAPTCHA deve ser usado. Para escolher vários formulários, mantenha pressionada a tecla Ctrl (PC) ou Command (Mac).
+   - Select qualquer um dos **[!UICONTROL Forms]** a seguir em que CAPTCHA deve ser usado. Para escolher vários formulários, mantenha pressionada a tecla Ctrl (PC) ou Command (Mac).
 
-      - `Admin Login`
-      - `Admin Forgot Password`
+     - `Admin Login`
+     - `Admin Forgot Password`
 
    - Defina **[!UICONTROL Displaying Modes]** como um dos seguintes:
 
-      - `Always` — CAPTCHA é sempre necessário para fazer logon no Admin.
-      - `After number of attempts to login` — Esta opção aplica-se somente ao formulário Login do Administrador. Quando selecionado, o campo _[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;é exibido. Insira o número de tentativas de logon que deseja permitir. Um valor de 0 (zero) é semelhante a configurar o Modo de Exibição como `Always`.
+     - `Always` — CAPTCHA é sempre necessário para fazer logon no Admin.
+     - `After number of attempts to login` — Esta opção aplica-se somente ao formulário Login do Administrador. Quando selecionado, o campo _[!UICONTROL Number of Unsuccessful Attempts to Login]_é exibido. Insira o número de tentativas de logon que deseja permitir. Um valor de 0 (zero) é semelhante a configurar o Modo de Exibição como `Always`.
 
      Para rastrear o número de tentativas de logon malsucedidas, cada tentativa de logon com um endereço de email e a partir de um endereço IP é contada. O número máximo de tentativas de logon permitidas no mesmo endereço IP é 1.000. Essa limitação se aplica somente quando CAPTCHA está ativado.
 
@@ -119,25 +117,25 @@ Os clientes podem ser solicitados a inserir um CAPTCHA sempre que fizerem logon 
 
      Para adicionar sua própria fonte, o arquivo de fonte deve residir no mesmo diretório de sua instalação do Commerce e deve ser declarado no arquivo `config.xml` do módulo CAPTCHA.
 
-   - Selecione qualquer um dos **[!UICONTROL Forms]** a seguir em que CAPTCHA deve ser usado. Para escolher vários formulários, mantenha pressionada a tecla Ctrl (PC) ou Command (Mac).
+   - Select qualquer um dos **[!UICONTROL Forms]** a seguir em que CAPTCHA deve ser usado. Para escolher vários formulários, mantenha pressionada a tecla Ctrl (PC) ou Command (Mac).
 
-      - `Applying coupon code`
-      - `Checkout/Placing Order`
-      - `Create user`
-      - `Login`
-      - `Forgot password`
-      - `Contact Us`
-      - `Change password`
-      - `Share Wishlist Form`
-      - `Payflow Pro` (consulte o artigo [patch de segurança](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _Base de Dados de Conhecimento_)
-      - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg) (somente Magento Open Source)
-      - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg) (somente Adobe Commerce)
-      - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg) (Disponível somente com Adobe Commerce B2B)
+     - `Applying coupon code`
+     - `Checkout/Placing Order`
+     - `Create user`
+     - `Login`
+     - `Forgot password`
+     - `Contact Us`
+     - `Change password`
+     - `Share Wishlist Form`
+     - `Payflow Pro` (consulte o artigo [patch de segurança](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _Base de Dados de Conhecimento_)
+     - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg) (somente Magento Open Source)
+     - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg) (somente Adobe Commerce)
+     - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg) (Disponível somente com Adobe Commerce B2B)
 
    - Defina **[!UICONTROL Displaying Mode]** como um dos seguintes:
 
-      - `Always` — CAPTCHA é sempre necessário para acessar os formulários selecionados.
-      - `After number of attempts to login` — Digite o número de tentativas de logon antes do CAPTCHA aparecer. Um valor de 0 (zero) é semelhante a &quot;Sempre&quot;. Quando selecionado, o número de tentativas de login malsucedidas é exibido. Essa opção não se aplica ao formulário Esqueceu a senha, que, se ativado, sempre exibe o CAPTCHA.
+     - `Always` — CAPTCHA é sempre necessário para acessar os formulários selecionados.
+     - `After number of attempts to login` — Digite o número de tentativas de logon antes do CAPTCHA aparecer. Um valor de 0 (zero) é semelhante a &quot;Sempre&quot;. Quando selecionado, o número de tentativas de login malsucedidas é exibido. Essa opção não se aplica ao formulário Esqueceu a senha, que, se ativado, sempre exibe o CAPTCHA.
 
    - Para **[!UICONTROL Number of Unsuccessful Attempts to Login]**, insira o número de vezes que um cliente pode fazer logon sem êxito antes que o CAPTCHA apareça. Se definido como zero (`0`), CAPTCHA é sempre usado.
 

@@ -25,7 +25,7 @@ A versão 2.1.4 corrige o logon com uma Adobe ID quando o Administrador é dispo
 
 ### Correções e aprimoramentos {#fixes-2-1-4}
 
-![Problema corrigido ](../assets/fix.svg)**entrar no Adobe ID com uma URL de Administrador personalizada**—Agora é possível entrar com sua Adobe ID quando a URL de Administrador usa um host ou porta diferente da URL de base da loja. Anteriormente, a entrada falhou com o erro `This page must be opened by the catalog-enrichment component.` Nenhuma alteração na configuração é necessária.
+![Problema corrigido &#x200B;](../assets/fix.svg)**entrar no Adobe ID com uma URL de Administrador personalizada**—Agora é possível entrar com sua Adobe ID quando a URL de Administrador usa um host ou porta diferente da URL de base da loja. Anteriormente, a entrada falhou com o erro `This page must be opened by the catalog-enrichment component.` Nenhuma alteração na configuração é necessária.
 
 >[!IMPORTANT]
 >

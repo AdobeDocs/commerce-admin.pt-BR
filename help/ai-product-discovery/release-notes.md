@@ -2,9 +2,9 @@
 title: Notas de versão da Descoberta de produto de IA
 description: Revise as notas de versão da Descoberta de produto de IA para recursos de enriquecimento de catálogo e PDP, correções, orientação de atualização, versões do Commerce compatíveis e problemas conhecidos.
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # Notas de versão da Descoberta de produto de IA
@@ -14,6 +14,22 @@ Essas notas de versão abordam atualizações no enriquecimento de catálogo e e
 ![Novos](../assets/new.svg) Novos recursos
 ![Correção de um problema](../assets/fix.svg) Correções e melhorias
 ![Problema conhecido](../assets/bug.svg) Problemas conhecidos
+
+## Versão 2.1.4 {#release-2-1-4}
+
+*8 de dezembro de 2026*
+
+[!BADGE Suportado]{type=Informative tooltip="Compatível"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 e 2.4.7 no PHP 8.3 a 8.5.
+
+A versão 2.1.4 corrige o logon com uma Adobe ID quando o Administrador é disponibilizado a partir de um host ou porta diferente do URL de base da loja.
+
+### Correções e aprimoramentos {#fixes-2-1-4}
+
+![Problema corrigido &#x200B;](../assets/fix.svg)**entrar no Adobe ID com uma URL de Administrador personalizada**—Agora é possível entrar com sua Adobe ID quando a URL de Administrador usa um host ou porta diferente da URL de base da loja. Anteriormente, a entrada falhou com o erro `This page must be opened by the catalog-enrichment component.` Nenhuma alteração na configuração é necessária.
+
+>[!IMPORTANT]
+>
+>Se o tema substituir o modelo `app.phtml` da extensão de enriquecimento do catálogo, atualize o tema para passar a solicitação para `CommerceServicesConfig::getCommerceBaseUrl()`, como faz o modelo de extensão. Sem essa alteração, a página de enriquecimento do catálogo não é carregada após a atualização.
 
 ## Versão 2.1.3 {#release-2-1-3}
 

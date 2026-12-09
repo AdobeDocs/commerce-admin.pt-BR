@@ -37,9 +37,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: ce37b0c2df1f0d1b410cf3487e650d839ce4f8b5
 workflow-type: tm+mt
-source-wordcount: '3608'
+source-wordcount: '3712'
 ht-degree: 0%
 ---
 
@@ -61,9 +61,9 @@ Complete as etapas a seguir para adicionar uma regra, descrever as condições e
 
 1. Para estabelecer o [escopo](../getting-started/websites-stores-views.md#scope-settings) da regra, faça o seguinte:
 
-   - Selecione o **[!UICONTROL Websites]** em que a promoção deverá estar disponível.
+   - Select o **[!UICONTROL Websites]** onde a promoção deverá estar disponível.
 
-   - Selecione o **[!UICONTROL Customer Groups]** ao qual a promoção se aplica.
+   - Select o **[!UICONTROL Customer Groups]** ao qual a promoção se aplica.
 
      Se quiser que a promoção esteja disponível somente para clientes registrados, **_não_** escolha a opção `NOT LOGGED IN`.
 
@@ -90,6 +90,7 @@ Complete as etapas a seguir para adicionar uma regra, descrever as condições e
 
    - ![Magento Open Source](../assets/open-source.svg) (somente Magento Open Source) Use o _Calendário_ (![Ícone de Calendário](../assets/icon-calendar.png)) para escolher o intervalo de datas **[!UICONTROL From]** e **[!UICONTROL To]** para a promoção.
    - ![Adobe Commerce](../assets/adobe-logo.svg) (somente Adobe Commerce as a Cloud Service) Use o _Calendário_ (![Ícone de Calendário](../assets/icon-calendar.png)) para escolher o intervalo de data e hora **[!UICONTROL From]** e **[!UICONTROL To]** para a promoção.
+   - ![Adobe Commerce](../assets/adobe-logo.svg) (somente Adobe Commerce as a Cloud Service) Para conceder a cada [código de cupom personalizado](price-rules-cart-coupon.md#method-3-custom-coupon-codes) sua própria data de expiração, defina **[!UICONTROL Use individual coupon expiration dates]** como `Yes`. Esta opção está disponível quando **[!UICONTROL Coupon]** está definido como `Specific Coupon` e **[!UICONTROL Use Auto Generation]** está desativado. Cada cupom para de funcionar em sua própria data de expiração ou na data **[!UICONTROL To]** da regra, o que ocorrer primeiro.
 
 1. Insira um número para definir o **[!UICONTROL Priority]** desta regra de preço em relação às Configurações de ação de outras regras de preço que estão ativas ao mesmo tempo.
 
@@ -230,13 +231,13 @@ Você pode definir uma condição para uma regra de preço do carrinho com base 
 
 1. Expanda **[!UICONTROL Conditions]**, clique no ícone &quot;+&quot; e selecione **[!UICONTROL Real-Time CDP Audience]** na lista.
 
-   ![Selecionar Condição de Público-Alvo do Real-Time CDP](./assets/rtcdp-conditions.png){width="300"}
+   ![Condição de público-alvo do Select Real-Time CDP](./assets/rtcdp-conditions.png){width="300"}
 
-1. Selecione o _Mais_ (**...**) clique em **[!UICONTROL Open Chooser]** e exiba todos os públicos-alvo disponíveis do Real-Time CDP.
+1. Select o _Mais_ (**...**) clique em **[!UICONTROL Open Chooser]** e exiba todos os públicos-alvo disponíveis do Real-Time CDP.
 
    ![Exibir Públicos-Alvo Do Real-Time CDP](./assets/rtcdp-conditions-chooser.png){width="600" zoomable="yes"}
 
-1. Selecione o público-alvo do Real-Time CDP que deseja usar para a regra de preço do carrinho.
+1. O Select é o público-alvo da Real-Time CDP que você deseja usar para a regra de preço do carrinho.
 
    | Opção | Descrição |
    |------|-----------|
@@ -267,7 +268,7 @@ As ações de regra de preço do carrinho de compras descrevem como os preços s
    | `Fixed amount discount` | Descontos subtraindo um valor fixo do preço original de cada item qualificado do carrinho. Por exemplo: insira `10` em [!UICONTROL Discount Amount] para um preço atualizado que seja US$ 10 a menos do que o preço original. |
    | Desconto de valor fixo para o carrinho inteiro | Desconta o carrinho inteiro subtraindo um valor fixo do total do carrinho. Por exemplo: digite 10 em [!UICONTROL Discount Amount] para subtrair $10 do total do carrinho. Por padrão, o desconto se aplica somente ao subtotal do carrinho. Para aplicar o desconto ao subtotal e enviar separadamente, use a opção _[!UICONTROL Apply to Shipping Amount]_. |
    | `Buy X get Y free` | Define uma quantidade X que o cliente deve comprar para receber uma quantidade Y **do mesmo produto/variação** gratuitamente. (O [!UICONTROL Discount Amount] é Y.) Uma quantidade total de X+Y do mesmo item deve estar presente/adicionada ao carrinho para que o desconto seja aplicado. |
-   | `Free Gift` | Adiciona um produto de presente gratuito ao carrinho quando as condições da regra são atendidas. Selecione o produto gratuito e a quantidade a ser adicionada ao carrinho. <br/><br/>**Observação:** ![Adobe Commerce](../assets/adobe-logo.svg) Este é um recurso exclusivo que está disponível somente no Adobe Commerce e não no Magento Open Source. ([Saiba mais](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/user-guides/home#product-editions)) <br/><br/>Não há suporte para este recurso em vitrines do Luma. Ele pode ser acessado por meio do [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) e está disponível nas vitrines do Edge Delivery Services (EDS). |
+   | `Free Gift` | Adiciona um produto de presente gratuito ao carrinho quando as condições da regra são atendidas. Select o produto gratuito e a quantidade a ser adicionada ao carrinho. <br/><br/>**Observação:** ![Adobe Commerce](../assets/adobe-logo.svg) Este é um recurso exclusivo que está disponível somente no Adobe Commerce e não no Magento Open Source. ([Saiba mais](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/user-guides/home#product-editions)) <br/><br/>Não há suporte para este recurso em vitrines do Luma. Ele pode ser acessado por meio do [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) e está disponível nas vitrines do Edge Delivery Services (EDS). |
 
    {style="table-layout:auto"}
 
@@ -379,6 +380,7 @@ Assista a este vídeo para saber mais sobre como criar regras de preço de carri
 | [!UICONTROL Coupon] | (Obrigatório) Indica se um cupom está associado à regra. Opções: <br/>**[!UICONTROL No Coupon]**- Nenhum cupom está associado à regra.<br/>**[!UICONTROL Specific Coupon]** - Um cupom específico está associado à regra. <br/>**[!UICONTROL Coupon Code]**- Quando solicitado, insira o Código do Cupom que o cliente deve inserir para aproveitar a promoção.<br/>**[!UICONTROL Use Auto Generation]** - Marque a caixa de seleção para gerar automaticamente vários códigos de cupom que podem ser usados com a promoção. <br/>**[!UICONTROL Auto]**- Exibe a seção _[!UICONTROL Manage Coupon Codes]_&#x200B;para definir o formato dos códigos de cupom a serem gerados. |
 | [!UICONTROL Uses per Coupon] | Determina quantas vezes o código do cupom pode ser usado. Se não houver limite, deixe o campo em branco. |
 | [!UICONTROL Uses per Customer] | Determina quantas vezes a regra de preço do carrinho pode ser usada pelo mesmo cliente registrado que pertence a qualquer grupo de clientes selecionado. Não se aplica a compradores de convidados que são membros do grupo de clientes NÃO CONECTADOS, ou a clientes que compram sem fazer logon em suas contas. Para sem limite, deixe em branco. |
+| [!UICONTROL Use individual coupon expiration dates] | (Somente Adobe Commerce as a Cloud Service) Disponível quando **[!UICONTROL Coupon]** está definido como `Specific Coupon` e **[!UICONTROL Use Auto Generation]** está desativado. Quando definido como `Yes`, cada código de cupom personalizado deixa de funcionar em sua própria data de expiração ou na data **[!UICONTROL To]** da regra, o que ocorrer primeiro. Quando definidas como `No` (padrão), as datas de expiração do cupom são armazenadas, mas não são impostas. Consulte [Códigos de cupom personalizados](price-rules-cart-coupon.md#method-3-custom-coupon-codes). |
 | [!UICONTROL Priority] | Um número que indica a prioridade dessa regra em relação a outras. As prioridades da mais alta para a mais baixa são `0,1,2,3...` |
 | [!UICONTROL Public in RSS Feed] | Determina se a promoção está incluída no RSS feed público da loja. Opções: `Yes` / `No` |
 | [!UICONTROL From] | ![Magento Open Source](../assets/open-source.svg) (somente Magento Open Source) A primeira data em que o cupom pode ser usado.<br><br>![Adobe Commerce](../assets/adobe-logo.svg) ([!DNL Adobe Commerce as a Cloud Service] somente) A data e a hora em que o cupom pode ser usado. |
@@ -419,7 +421,7 @@ Especifica as condições que devem ser atendidas antes que a regra de preço do
 
 | Campo | Descrição |
 |--- |--- |
-| [!UICONTROL Apply] | Determina o tipo de cálculo aplicado à compra. Opções: <br/>**[!UICONTROL Percent of product price discount]**- Item de descontos subtraindo uma porcentagem do preço original. Por exemplo: insira `10` em _[!UICONTROL Discount Amount]_&#x200B;para um preço atualizado 10% menor que o preço original.<br/>**[!UICONTROL Fixed amount discount]**- Descontos subtraindo um valor fixo do preço original de cada item qualificado do carrinho. Por exemplo: insira `10` em&#x200B;_[!UICONTROL Discount Amount]_ para um preço atualizado que seja US$ 10 a menos do que o preço original. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Desconta o carrinho inteiro subtraindo um valor fixo do subtotal do carrinho. Por exemplo: digite `10` em _[!UICONTROL Discount Amount]_&#x200B;para subtrair $10 do subtotal do carrinho. Por padrão, o desconto se aplica somente ao subtotal do carrinho. Para aplicar o desconto ao subtotal e enviar separadamente, consulte_Aplicar ao Valor da Remessa _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Define uma quantidade que o cliente deve comprar para receber uma quantidade gratuitamente. (O&#x200B;_[!UICONTROL Discount Amount]_ é Y.) <br/>**[!UICONTROL Free Gift]**- Adiciona um produto de presente gratuito ao carrinho quando as condições da regra são atendidas. Selecione o produto gratuito e a quantidade a ser adicionada ao carrinho. ![Adobe Commerce](../assets/adobe-logo.svg) (somente Adobe Commerce). Esse recurso não é compatível com vitrines Luma. Ele pode ser acessado por meio do [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) e está disponível nas vitrines do Edge Delivery Services (EDS). |
+| [!UICONTROL Apply] | Determina o tipo de cálculo aplicado à compra. Opções: <br/>**[!UICONTROL Percent of product price discount]**- Item de descontos subtraindo uma porcentagem do preço original. Por exemplo: insira `10` em _[!UICONTROL Discount Amount]_&#x200B;para um preço atualizado 10% menor que o preço original.<br/>**[!UICONTROL Fixed amount discount]**- Descontos subtraindo um valor fixo do preço original de cada item qualificado do carrinho. Por exemplo: insira `10` em&#x200B;_[!UICONTROL Discount Amount]_ para um preço atualizado que seja US$ 10 a menos do que o preço original. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Desconta o carrinho inteiro subtraindo um valor fixo do subtotal do carrinho. Por exemplo: digite `10` em _[!UICONTROL Discount Amount]_&#x200B;para subtrair $10 do subtotal do carrinho. Por padrão, o desconto se aplica somente ao subtotal do carrinho. Para aplicar o desconto ao subtotal e enviar separadamente, consulte_Aplicar ao Valor da Remessa _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Define uma quantidade que o cliente deve comprar para receber uma quantidade gratuitamente. (O&#x200B;_[!UICONTROL Discount Amount]_ é Y.) <br/>**[!UICONTROL Free Gift]**- Adiciona um produto de presente gratuito ao carrinho quando as condições da regra são atendidas. Select o produto gratuito e a quantidade a ser adicionada ao carrinho. ![Adobe Commerce](../assets/adobe-logo.svg) (somente Adobe Commerce). Esse recurso não é compatível com vitrines Luma. Ele pode ser acessado por meio do [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) e está disponível nas vitrines do Edge Delivery Services (EDS). |
 | [!UICONTROL Discount Amount] | (Obrigatório) A quantia de desconto oferecida. |
 | [!UICONTROL Maximum Qty Discount is Applied To] | Define o número máximo de produtos aos quais o desconto pode ser aplicado na mesma compra. |
 | [!UICONTROL Discount Qty Step (Buy X)] | Define o número de produtos representados por `X` em uma promoção de `Buy X Get Y Free`. Além disso, define quantos produtos devem ser adicionados ao carrinho juntos em lotes para aplicar promoções de `Fixed amount discount` e `Percent of product price discount`. |

@@ -4,9 +4,9 @@ user-guide-description: Documentação e recursos para comerciantes do Adobe Com
 title: Guias do usuário de administração do Adobe Commerce
 feature: Admin Workspace
 nudge: true
-source-git-commit: 9d7a4f4e98fe2d2d51261d96a2e072c28925babd
+source-git-commit: 6ad342e7816e7d86db3f1d8854486694b697cf6d
 workflow-type: tm+mt
-source-wordcount: '186'
+source-wordcount: '188'
 ht-degree: 10%
 ---
 # Guias do usuário de administração do Adobe Commerce {#user-guides}
@@ -16,7 +16,7 @@ ht-degree: 10%
 - [Adobe Commerce B2B](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/b2b/guide-overview)
 - [Gerenciamento de catálogo](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/catalog/guide-overview)
 - [[!DNL Inventory Management]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/inventory/guide-overview)
-- [Serviços de merchandising com o CCDM](https://experienceleague.adobe.com/en/docs/commerce-admin/optimizer/overview)
+- [Serviços de merchandising com o CCDM](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/merchandising-with-ccdm/overview)
 - [Merchandising e promoções](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/marketing/guide-overview)
 - [Descoberta de produto de IA](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/guide-overview)
 - [Conteúdo e design](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/content-design/guide-overview)

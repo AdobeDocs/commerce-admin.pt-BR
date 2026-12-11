@@ -9,7 +9,7 @@ ht-degree: 1%
 ---
 # Criar regras de marca de Enriquecimento de Catálogo
 
-As regras de governança de marca e governança de marca estão disponíveis somente para o Enriquecimento do catálogo. Não se aplicam ao enriquecimento em PDP. Essas regras definem requisitos para nomes de produtos e descrições gerados por [!DNL Commerce Catalog Agent]. Edite ou configure uma Regra padrão para seus padrões de marca padrão e, em seguida, crie regras personalizadas para campanhas específicas, categorias de produtos ou submarcas. Selecione uma regra ao criar um trabalho de [Enriquecimento do catálogo](catalog-enrichment.md).
+As regras de governança de marca e governança de marca estão disponíveis somente para o Enriquecimento do catálogo. Não se aplicam ao enriquecimento em PDP. Essas regras definem requisitos para nomes de produtos e descrições gerados por [!DNL Commerce Catalog Agent]. Edite ou configure uma Regra padrão para seus padrões de marca padrão e, em seguida, crie regras personalizadas para campanhas específicas, categorias de produtos ou submarcas. Select uma regra ao criar um trabalho de [Enriquecimento do catálogo](catalog-enrichment.md).
 
 ## Governança de marca aberta
 
@@ -34,7 +34,7 @@ O [!DNL Adobe Commerce] aplica a Regra Padrão por padrão ao criar um trabalho 
 
 ### Regras personalizadas
 
-É possível criar qualquer número de regras personalizadas para uma campanha, categoria de produto ou submarca. Uma regra personalizada não é aplicada automaticamente. Selecione-a ao criar um trabalho de Enriquecimento de catálogo.
+É possível criar qualquer número de regras personalizadas para uma campanha, categoria de produto ou submarca. Uma regra personalizada não é aplicada automaticamente. Faça o Select ao criar um trabalho de Enriquecimento de catálogo.
 
 Uma regra personalizada não herda valores da Regra padrão. Ao criar uma regra personalizada, você pode copiar os valores atuais da Regra padrão como um ponto de partida único. Alterações posteriores na Regra padrão não atualizam a regra personalizada.
 

@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1241'
 ht-degree: 0%
 ---
 # Fluxos de trabalho e caso de uso de modelos de cotação
@@ -84,9 +84,7 @@ Os modelos de cota podem ser iniciados pelo comprador ou pelo vendedor.
 
   ![Vendedor que inicia uma cotação de comprador a partir da grade Cotações no Administrador](./assets/quote-template-create-from-grid.png){width="700" zoomable="yes"}
 
-  Quando o vendedor cria o modelo de cotação, o padrão da data de expiração ([!UICONTROL Valid until] campo de data) é 180 dias. Se o comprador criou o modelo, a data de expiração está em branco.  O comprador deve definir a data de expiração antes de enviar o modelo de volta ao comprador para revisão.
-
-  Quando o vendedor cria o modelo de cotação, o padrão da data de expiração (*[!UICONTROL Valid until]* campo de data) é 180 dias. Se o comprador criou o modelo, a data de expiração está em branco.  O comprador deve definir a data de expiração antes de enviar o modelo de volta ao comprador para revisão.
+  Quando o vendedor cria o modelo de cotação, o padrão da data de expiração (*[!UICONTROL Valid until]* campo de data) é 180 dias. Se o comprador criou o modelo, a data de expiração está em branco. O comprador deve definir a data de expiração antes de enviar o modelo de volta ao vendedor para revisão.
 
 **Etapa 2: revisão e negociação da cotação (revisão)**
 

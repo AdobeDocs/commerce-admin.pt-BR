@@ -45,24 +45,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
 ---
 # Gerenciar contas da empresa
 
-A página _[!UICONTROL Companies]_&#x200B;lista todas as contas da empresa atual, independentemente do status. Todas as solicitações pendentes de aprovação são exibidas na parte superior da lista.
+A página _[!UICONTROL Companies]_lista todas as contas da empresa atual, independentemente do status. Todas as solicitações pendentes de aprovação são exibidas na parte superior da lista.
 
 ![Grade de Empresas](./assets/companies-grid-view.png){width="700" zoomable="yes"}
 
 Use o controle *[!UICONTROL Columns]* para personalizar as colunas exibidas na grade. Personalize as empresas exibidas na visualização usando os recursos de pesquisa e filtro.
 
-- Localize empresas na grade **Empresas** usando _[!UICONTROL Search]_. A pesquisa indexa as colunas **Nome da Empresa**&#x200B;e **Pai**.
+- Localize empresas na grade **Empresas** usando _[!UICONTROL Search]_. A pesquisa indexa as colunas **Nome da Empresa**e **Pai**.
 
 - Personalize a exibição para incluir registros que atendam a critérios específicos usando o [!UICONTROL Filter]. Por exemplo, se o site B2B estiver configurado para gerenciar contas de empresa únicas e [hierarquias de empresa](manage-companies.md), você poderá filtrar por `[!UICONTROL Company Type - Company]` para exibir apenas empresas únicas, ou por `[!UICONTROL Company Type - Parent]` para mostrar apenas a empresa principal de cada hierarquia.
 
-Aplique uma ação a vários registros da empresa usando o controle _[!UICONTROL Actions]_&#x200B;acima da grade. Por exemplo, em vez de aprovar cada solicitação individual de empresa, você pode selecionar várias solicitações para ativar as contas em uma única ação. As ações disponíveis dependem das [permissões](../systems/permissions.md) para a função atribuída à sua conta de usuário administrador.
+Aplique uma ação a vários registros da empresa usando o controle _[!UICONTROL Actions]_acima da grade. Por exemplo, em vez de aprovar cada solicitação individual de empresa, você pode selecionar várias solicitações para ativar as contas em uma única ação. As ações disponíveis dependem das [permissões](../systems/permissions.md) para a função atribuída à sua conta de usuário administrador.
 
 ## Recursos de função da empresa
 
@@ -83,11 +83,11 @@ Exiba e gerencie as contas de usuário das empresas no menu Administrador seleci
 
 - Exiba ou altere as definições de configuração de uma conta de empresa individual selecionando **[!UICONTROL Edit]** na coluna **[!UICONTROL Action]** para o registro de conta da empresa.
 
-  ![Selecione uma ação para aplicar às empresas selecionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![Ação do Select a ser aplicada às empresas selecionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- Exiba ou altere um grupo de contas da empresa selecionadas usando as opções disponíveis no controle [!UICONTROL Actions]*, acima da grade.
+- Exiba ou altere um grupo de contas da empresa selecionadas usando as opções disponíveis no controle [!UICONTROL Actions], acima da grade.
 
-  ![Selecione uma ação para aplicar às empresas selecionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![Ação do Select a ser aplicada às empresas selecionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 Consulte as seções a seguir para obter instruções sobre como aplicar cada ação.
 
@@ -120,7 +120,7 @@ Método 2: **Na página de edição da conta**
 
 1. Na coluna _Ações_ na extremidade direita, selecione [!UICONTROL **Editar**].
 
-1. Selecione a guia [!UICONTROL **Informações da conta**].
+1. Select na guia [!UICONTROL **Informações da conta**].
 
 1. Defina o [!UICONTROL **Cliente Ativo**] como `Yes` ou `No`.
 
@@ -206,7 +206,7 @@ Método 2: **Edição completa**
 
 1. Na grade, localize o registro da empresa a ser editado.
 
-1. Selecione **[!UICONTROL Edit]** na coluna _[!UICONTROL Action]_.
+1. Select **[!UICONTROL Edit]** da coluna _[!UICONTROL Action]_.
 
 1. Faça as alterações necessárias nas informações da empresa.
 
@@ -248,7 +248,7 @@ O perfil da empresa pode ser mantido na vitrine pelo administrador da empresa, e
 
 Você pode aprender sobre como gerenciar contas da empresa assistindo a este vídeo:
 
->[!VIDEO](https://video.tv.adobe.com/v/3412497?captions=por_br&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344447?quality=12&learn=on)
 
 ## Gerenciamento da empresa
 
@@ -260,7 +260,7 @@ Consulte [Gerenciar hierarquia da empresa](manage-company-hierarchy.md) para obt
 
 ## Gerenciar configuração de exibição de catálogo
 
-Com a extensão [!DNL Adobe Commerce Optimizer Connector for B2B] instalada, a seção _[!UICONTROL Catalog Views]_&#x200B;de uma conta da empresa lista as exibições de catálogo [!DNL Adobe Commerce Optimizer] projetadas do catálogo compartilhado atribuído à empresa e permite gerenciar as chaves de acesso restrito que as protegem.
+Com a extensão [!DNL Adobe Commerce Optimizer Connector for B2B] instalada, a seção _[!UICONTROL Catalog Views]_de uma conta da empresa lista as exibições de catálogo [!DNL Adobe Commerce Optimizer] projetadas do catálogo compartilhado atribuído à empresa e permite gerenciar as chaves de acesso restrito que as protegem.
 
 1. Na barra lateral _Admin_, vá para **[!UICONTROL Customers]** > **[!UICONTROL Companies]**.
 

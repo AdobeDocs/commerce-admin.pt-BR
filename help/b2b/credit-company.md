@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1228'
 ht-degree: 0%
@@ -202,8 +202,7 @@ Ao gerenciar créditos da empresa, implemente medidas de segurança robustas par
 
 ## Práticas recomendadas
 
-* &#x200B;
-  * **Gerenciamento de Política de Crédito**—Ao gerenciar o crédito da empresa, estabeleça políticas claras para definir limites de crédito com base no histórico de pagamento do cliente e nos relacionamentos comerciais. Examine regularmente os saldos pendentes e os padrões de pagamento para avaliar o risco e sempre documente as alterações nas configurações de crédito com motivos detalhados para fins de auditoria.
+* **Gerenciamento de Política de Crédito**—Ao gerenciar o crédito da empresa, estabeleça políticas claras para definir limites de crédito com base no histórico de pagamento do cliente e nos relacionamentos comerciais. Examine regularmente os saldos pendentes e os padrões de pagamento para avaliar o risco e sempre documente as alterações nas configurações de crédito com motivos detalhados para fins de auditoria.
 
 Processar os pagamentos imediatamente para manter saldos precisos e garantir que as configurações de moeda de crédito se alinhem às operações comerciais principais de cada empresa.
 

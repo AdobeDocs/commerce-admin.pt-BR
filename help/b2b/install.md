@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
@@ -80,7 +80,7 @@ A extensão B2B do Adobe Commerce `magento/extension-b2b` está disponível para
 
 >[!ENDSHADEBOX]
 
-Instale a extensão B2B (`magento/b2b-extension`) usando o Composer. A extensão é um metapackage de compositor que inclui a coleção de módulos que habilitam os recursos B2B para uma instância do Adobe Commerce. Para obter uma lista de módulos incluídos, consulte [Pacotes B2B](packages.md).
+Instale a extensão B2B (`magento/extension-b2b`) usando o Composer. A extensão é um metapackage de compositor que inclui a coleção de módulos que habilitam os recursos B2B para uma instância do Adobe Commerce. Para obter uma lista de módulos incluídos, consulte [Pacotes B2B](packages.md).
 
 >[!BEGINTABS]
 
@@ -218,7 +218,7 @@ Evite possíveis problemas de processamento ou atrasos adicionando os seguintes 
 
 - `--batch-size <value>`— Permite limitar os recursos do sistema consumidos pelos consumidores (CPU, memória). Usar lotes menores reduz o uso de recursos e, portanto, resulta em um processamento mais lento.  Se especificado, as mensagens em uma fila serão consumidas em lotes de `<value>` cada. Essa opção é aplicável somente para o consumidor do lote. Se `--batch-size` não estiver definido, o consumidor do lote receberá todas as mensagens disponíveis em uma fila.
 
-Para obter informações sobre opções de configuração adicionais, consulte [Configuração-específica](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=pt-BR#specific-configuration).
+Para obter informações sobre opções de configuração adicionais, consulte [Configuração-específica](https://experienceleague.adobe.com/pt-br/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration).
 
 ### Iniciar consumidores de mensagem
 

@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
@@ -83,11 +83,11 @@ Exiba e gerencie as contas de usuário das empresas no menu Administrador seleci
 
 - Exiba ou altere as definições de configuração de uma conta de empresa individual selecionando **[!UICONTROL Edit]** na coluna **[!UICONTROL Action]** para o registro de conta da empresa.
 
-  ![Selecione uma ação para aplicar às empresas selecionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![Ação do Select a ser aplicada às empresas selecionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- Exiba ou altere um grupo de contas da empresa selecionadas usando as opções disponíveis no controle [!UICONTROL Actions]*, acima da grade.
+- Exiba ou altere um grupo de contas da empresa selecionadas usando as opções disponíveis no controle [!UICONTROL Actions], acima da grade.
 
-  ![Selecione uma ação para aplicar às empresas selecionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![Ação do Select a ser aplicada às empresas selecionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 Consulte as seções a seguir para obter instruções sobre como aplicar cada ação.
 
@@ -120,7 +120,7 @@ Método 2: **Na página de edição da conta**
 
 1. Na coluna _Ações_ na extremidade direita, selecione [!UICONTROL **Editar**].
 
-1. Selecione a guia [!UICONTROL **Informações da conta**].
+1. Select na guia [!UICONTROL **Informações da conta**].
 
 1. Defina o [!UICONTROL **Cliente Ativo**] como `Yes` ou `No`.
 
@@ -206,7 +206,7 @@ Método 2: **Edição completa**
 
 1. Na grade, localize o registro da empresa a ser editado.
 
-1. Selecione **[!UICONTROL Edit]** na coluna _[!UICONTROL Action]_.
+1. Select **[!UICONTROL Edit]** da coluna _[!UICONTROL Action]_.
 
 1. Faça as alterações necessárias nas informações da empresa.
 

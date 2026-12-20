@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # Verificação de segurança
@@ -204,7 +204,11 @@ Para configurar a Ferramenta de verificação de segurança no seu site do Adobe
 
 1. Digite o **[!UICONTROL Email Address]** onde deseja receber notificações de verificações concluídas e atualizações de segurança.
 
-   ![Endereço de email](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>Somente a conta que configurou a verificação de um site pode exibir seus relatórios no [painel Verificação de Segurança](https://account.magento.com/scanner/websites/grid/). Outros usuários podem configurar suas próprias verificações para exibir relatórios online. Para compartilhar relatórios de verificação por email, especifique os recipients no campo **[!UICONTROL Receive report notifications and security updates at]** ao configurar a verificação automática.
+
+    ![Endereço de email](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. Quando terminar, clique em **[!UICONTROL Submit]**.
 

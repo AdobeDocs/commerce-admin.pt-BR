@@ -36,9 +36,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '597'
+source-wordcount: '598'
 ht-degree: 0%
 ---
 # Visão geral do catálogo compartilhado
@@ -91,6 +91,6 @@ Os [controles de ações](../getting-started/admin-actions-control.md) no canto 
 | [!UICONTROL Customer Tax Class] | A classe de imposto atribuída ao grupo de clientes correspondente. Essa coluna não aparece na grade padrão, mas pode ser adicionada alterando o layout da coluna. |
 | [!UICONTROL Created At] | A data e a hora em que o catálogo compartilhado foi criado. |
 | [!UICONTROL Created By] | O nome e o sobrenome do administrador de armazenamento que criou o catálogo compartilhado. |
-| [!UICONTROL Action] | Lista as ações que serão aplicadas aos catálogos selecionados. Opções: `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
+| [!UICONTROL Action] | Lista ações que podem ser aplicadas aos catálogos selecionados. Opções: `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
 
 {style="table-layout:auto"}

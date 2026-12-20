@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # Regras de aprovação de ordem de compra
@@ -71,7 +71,7 @@ Para criar uma regra de aprovação, um cliente conclui as seguintes etapas:
 
 1. Se necessário, altera a regra de **[!UICONTROL Enabled]** para **[!UICONTROL Disabled]**.
 
-   A regra é ativada como o padrão, mas um cliente pode criar a regra usando uma configuração desativada e depois ativá-la quando estiver pronto para aplicá-la.
+   A regra é ativada por padrão, mas um cliente pode criá-la usando uma configuração desativada e depois ativá-la quando estiver pronto para aplicá-la.
 
 1. Para **[!UICONTROL Rule name]**, insira um nome curto, mas descritivo, para a Regra, como `Orders less than $100`.
 

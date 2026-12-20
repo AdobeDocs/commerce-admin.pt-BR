@@ -29,7 +29,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '676'
 ht-degree: 3%
@@ -79,7 +79,7 @@ O [representante de vendas](account-company-manage.md) que é atribuído como o 
 
 1. Conclua a seção **[!UICONTROL Company Status Change]**:
 
-   - Defina **[!UICONTROL Company Status Change for Email Recipient]** como [contato da loja](../getting-started/store-details.md#store-email-addresses) que deverá ser notificado quando o status de uma empresa for alterado.
+   - Defina **[!UICONTROL Company Status Change Email Recipient]** como [contato da loja](../getting-started/store-details.md#store-email-addresses) que deverá ser notificado quando o status de uma empresa for alterado.
 
    - No campo **[!UICONTROL Send Company Status Change Email Copy To]**, insira o endereço de email de cada pessoa que receberá uma cópia da notificação de alteração de status. Separe vários endereços de email com vírgulas.
 

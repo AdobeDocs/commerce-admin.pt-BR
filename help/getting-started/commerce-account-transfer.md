@@ -29,14 +29,20 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55f9389c51fd4e1f9aa2475ad999c79f5f7f00df
+source-git-commit: 3fc2ca341785d1b5c03897794c49501b73338c85
 workflow-type: tm+mt
-source-wordcount: '1677'
+source-wordcount: '1836'
 ht-degree: 0%
 ---
 # Transferir uma conta do Adobe Commerce
 
 À medida que as responsabilidades comerciais mudam, talvez seja necessário transferir sua conta da Adobe Commerce para um novo proprietário ou para outro endereço de email. Essa transferência requer uma alteração no email do usuário principal associado à conta.
+
+>[!NOTE]
+>
+>Use as etapas abaixo somente para transferências de licença padrão de um usuário para outro na mesma organização.
+>
+>Se a sua transferência envolver um novo contrato ou uma alteração organizacional, como uma reestruturação, fusão ou aquisição, consulte [Transferência de licença devido a reestruturação](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-kcs/kbarticles/ka-25234) ou [enviar uma solicitação de suporte](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Inclua os detalhes do contrato para que o Suporte da Adobe Commerce possa avaliar a estrutura da conta.
 
 As informações a seguir descrevem o processo de transferência de uma conta do Adobe Commerce (MAGEID). Ela não inclui alterações na Adobe Commerce na propriedade do projeto de infraestrutura em nuvem ou na propriedade de [!DNL New Relic]. Para obter mais informações sobre o acesso aos projetos na nuvem, consulte [Gerenciar acesso do usuário](https://experienceleague.adobe.com/pt-br/docs/commerce-on-cloud/user-guide/project/user-access) no _Guia do Commerce na Infraestrutura da Nuvem_.
 
@@ -198,11 +204,14 @@ Depois que o novo proprietário configurar com êxito sua Adobe ID com o endere�
 
 Depois que o novo proprietário verificar o endereço de email, continue para [Etapas finais](#final-steps) para que o Suporte da Adobe Commerce possa atualizar registros de conta como o perfil [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/).
 
-## Precisa de ajuda para transferir sua conta?**
+## Precisa de ajuda para transferir sua conta?
 
-Se nenhum dos tipos de transferência acima corresponder à sua situação, ou se você não puder acessar o endereço de email do proprietário atual, envie um tíquete de Suporte da Adobe Commerce.
+Envie um tíquete de Suporte da Adobe Commerce se qualquer uma das situações a seguir se aplicar:
+* A transferência de licença envolve um novo contrato ou uma alteração na organização, como uma reestruturação, reorganização, fusão ou aquisição. Para obter orientação, consulte [Transferência de licença devido à reestruturação](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-kcs/kbarticles/ka-25234).
+* Nenhum dos tipos de transferência acima corresponde à sua situação.
+* Não é possível acessar o endereço de email do proprietário atual e sua equipe de TI não pode configurar o encaminhamento de email.
 
-Em sua solicitação, explique qual tipo de transferência não se aplica e se o email do proprietário atual está acessível. Inclua as MAGEIDs atuais e as novas IDs do proprietário, as Adobe IDs e os endereços de email associados, se conhecidos. O Suporte da Adobe pode analisar sua situação e aconselhá-lo sobre as próximas etapas.
+Em sua [solicitação de suporte](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), explique por que sua transferência está fora dos tipos de transferência padrão. Inclua todos os detalhes do contrato que você tenha, juntamente com a MAGEID, o Adobe ID e o endereço de email associado para os proprietários atuais e novos, se conhecidos.
 
 ## Etapas finais
 

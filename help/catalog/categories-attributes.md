@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Este recurso está disponível para o **Adobe Commerce na nuvem ou no local** integrado ao Adobe Commerce Optimizer por meio do [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+>Este recurso está disponível para o **Adobe Commerce na nuvem ou no local** integrado ao Adobe Commerce Optimizer por meio do [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/pt-br/docs/commerce/aco-optimizer-connector/overview).
 
 Atributos de categoria são campos adicionais usados para descrever categorias no catálogo. Por exemplo, é possível adicionar campos para um subtítulo de categoria ou resumo. A configuração de armazenamento define quais atributos estão disponíveis quando você configura uma categoria.
 

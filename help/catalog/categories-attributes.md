@@ -56,7 +56,7 @@ Você pode definir um atributo de categoria como um dos seguintes tipos:
 
 ## Gerenciar atributos de categoria
 
-A página _[!UICONTROL Category Attributes]_mostra os atributos que estão disponíveis para categorias.
+A página _[!UICONTROL Category Attributes]_&#x200B;mostra os atributos que estão disponíveis para categorias.
 
 ![Grade de atributos de categoria](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ A grade contém as seguintes informações:
 
 {style="table-layout:auto"}
 
-Use os [controles de filtro](../getting-started/admin-grid-controls.md) para localizar um atributo de categoria na grade. Use o menu **[!UICONTROL Select]** na coluna _[!UICONTROL Action]_para gerenciar um atributo.
+Use os [controles de filtro](../getting-started/admin-grid-controls.md) para localizar um atributo de categoria na grade. Use o menu **[!UICONTROL Select]** na coluna _[!UICONTROL Action]_&#x200B;para gerenciar um atributo.
 
 ## Criar um atributo de categoria
 

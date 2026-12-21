@@ -1,12 +1,12 @@
 ---
-source-git-commit: c5e3739c5246f77fb7e601d31f0e20485911775d
+source-git-commit: c38e798aa6f2c49b715d3a442827292ce7f73590
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.pt-BR/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -28,7 +28,7 @@ Qualquer atributo de produto filtrável pode ser usado como uma faceta. Os aspec
    - Na lista *Atributos de facetas*, escolha o atributo de produto que deseja usar como faceta e clique em **Adicionar**.
    - Para localizar um atributo de produto específico, insira os primeiros caracteres do nome do atributo na caixa *Pesquisar*. Em seguida, clique em **Adicionar**.
 
-   A faceta é adicionada à parte inferior da lista *Facetas dinâmicas* e o botão *Publicar alterações* fica disponível.
+   A faceta é adicionada à parte inferior da lista *Facetas dinâmicas*.
 
 1. Se a faceta que você deseja adicionar não puder ser encontrada, use a [API de Metadados](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"} para definir o parâmetro `filterable`:
 
@@ -71,12 +71,8 @@ O pin altera a cor quando clicado e é usado para mover a faceta para a seção 
 1. Localize a faceta na lista e clique no seletor (![Mais seletor](/help/assets/ccdm-shared/recommendations/btn-more.png)) mais.
 1. Clique em **Excluir**.
 1. Quando for solicitada a confirmação, clique em **Excluir faceta**.
-A faceta é removida da loja após as alterações serem publicadas.
 
-## Publicar alterações
-
-1. Para atualizar a loja com suas alterações, clique em **[!UICONTROL Publish]**.
-1. Aguarde cerca de 15 minutos para que as atualizações apareçam em sua loja.
+   A faceta excluída desaparece da loja imediatamente.
 
 ## Informações adicionais
 

@@ -4,9 +4,9 @@ user-guide-description: Informações abrangentes sobre recursos de gerenciament
 breadcrumb-title: Gerenciamento de catálogo
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
+source-git-commit: 184109937d7d58d15dcd6658dce6f6a298e335d9
 workflow-type: tm+mt
-source-wordcount: '250'
+source-wordcount: '252'
 ht-degree: 1%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 1%
     + [Gerenciar termos de pesquisa](search-terms.md)
 + Categorias {#categories}
   + [Visão geral da categoria](categories.md)
+  + [Atributos de categoria](categories-attributes.md)
   + [Categoria raiz e hierarquia](category-root.md)
   + [Categorias ocultas](category-hidden.md)
   + Criar e atualizar categorias {#create}
@@ -96,4 +97,4 @@ ht-degree: 1%
     + [Criar e excluir atributos](attribute-product-create.md)
     + [Atualizações em massa](bulk-product-attribute-update.md)
     + [Conjuntos de atributos](attribute-sets.md)
-+ [Retornar aos Guias do usuário do administrador](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/user-guides/home)
++ [Retornar aos Guias do usuário do administrador](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)

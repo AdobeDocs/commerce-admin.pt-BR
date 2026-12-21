@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
+source-git-commit: f9328d84176d537c56109420039f13ef196f869f
 workflow-type: tm+mt
-source-wordcount: 1165
+source-wordcount: '1278'
 ht-degree: 0%
-
 ---
-
 # Criar categorias
 
 A estrutura de categoria do catálogo é como uma árvore de cabeça para baixo, com a raiz na parte superior. Cada seção da árvore pode ser expandida e recolhida. As categorias desativadas ou ocultas ficam esmaecidas. As categorias no primeiro nível (abaixo da [raiz](category-root.md)) normalmente aparecem como opções no [menu principal](navigation-top.md). É possível criar quantas subcategorias adicionais forem necessárias, de acordo com a profundidade máxima do menu definida na configuração. As categorias podem ser arrastadas e soltas em outros locais na árvore. O número da ID da categoria aparece entre parênteses após o nome da categoria na parte superior da página.
@@ -55,7 +53,7 @@ Use essas práticas recomendadas ao planejar e criar categorias.
 
 ### Estrutura de categoria
 
-A estrutura das categorias no menu principal pode afetar a experiência e o desempenho do cliente. Como prática recomendada, você deve identificar uma categoria de nível superior abrangente e evitar ter outras categorias com o mesmo nome. Por exemplo, em vez de ter várias categorias para &quot;Crianças&quot; organizadas em diferentes departamentos, como `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. Pode ser mais eficiente criar a categoria pai de nível superior `Kids` e, em seguida, criar subcategorias conforme necessário abaixo. Seja consistente com a estrutura da categoria e use a mesma abordagem para todos os tipos de produtos no catálogo.
+A estrutura das categorias no menu principal pode afetar a experiência e o desempenho do cliente. Como prática recomendada, identifique uma categoria de nível superior abrangente e evite ter outras categorias com o mesmo nome. Por exemplo, em vez de ter várias categorias para &quot;Crianças&quot; organizadas em diferentes departamentos, como `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. Pode ser mais eficiente criar a categoria pai de nível superior `Kids` e, em seguida, criar subcategorias conforme necessário abaixo. Seja consistente com a estrutura da categoria e use a mesma abordagem para todos os tipos de produtos no catálogo.
 
 ### Regras de negócios e automação
 
@@ -83,7 +81,7 @@ Além disso, defina quaisquer palavras-chave e atributos associados, como:
 
 1. Na barra lateral _Admin_, vá para **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
 
-1. Defina **[!UICONTROL Store View]** para determinar onde a nova categoria deverá estar disponível.
+1. Para determinar onde a nova categoria deve estar disponível, defina **[!UICONTROL Store View]**.
 
 1. Na árvore de categorias, selecione a categoria principal da nova categoria.
 
@@ -145,17 +143,17 @@ Além disso, defina quaisquer palavras-chave e atributos associados, como:
    - `Static Block Only`
    - `Static Block and Products`
 
-1. Se desejar que a página de categoria inclua a seção _`Filter by Attribute`_da navegação em camadas, defina **[!UICONTROL Anchor]**&#x200B;como `Yes`.
+1. Se desejar que a página de categoria inclua a seção _`Filter by Attribute`_da navegação em camadas, defina **[!UICONTROL Anchor]**como `Yes`.
 
-1. Para as opções **[!UICONTROL Available Product Listing Sort By]**, selecione um ou mais dos valores disponíveis que estarão disponíveis para que os clientes classifiquem a lista. Esta configuração não se aplica ao [!DNL Live Search] [Widget de página de listagem de produtos](https://experienceleague.adobe.com/pt-br/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Para as opções **[!UICONTROL Available Product Listing Sort By]**, selecione um ou mais dos valores disponíveis que estarão disponíveis para que os clientes classifiquem a lista. Esta configuração não se aplica ao [!DNL Live Search] [Widget de página de listagem de produtos](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
-   Por padrão, todos os valores disponíveis são incluídos. Desmarque a caixa de seleção **[!UICONTROL Use All]** para alterar as seleções. Por exemplo, os valores podem incluir:
+   Por padrão, todos os valores disponíveis são incluídos. Para alterar as seleções, desmarque a caixa de seleção **[!UICONTROL Use All]**. Por exemplo, os valores podem incluir:
 
    - `Position`
    - `Product Name`
    - `Price`
 
-1. Para definir a ordem de classificação padrão da categoria, escolha o valor **[!UICONTROL Default Product Listing Sort By]**. Esta configuração não se aplica ao [!DNL Live Search] [Widget de página de listagem de produtos](https://experienceleague.adobe.com/pt-br/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Para definir a ordem de classificação padrão da categoria, escolha o valor **[!UICONTROL Default Product Listing Sort By]**. Esta configuração não se aplica ao [!DNL Live Search] [Widget de página de listagem de produtos](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
 1. Para alterar a configuração padrão de navegação em camada [etapa de preço](navigation-layered.md#configure-price-navigation), faça o seguinte:
 
@@ -219,7 +217,26 @@ Além disso, defina quaisquer palavras-chave e atributos associados, como:
 
    ![Permissões de categoria](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## Etapa 8: concluir as configurações de design
+## Etapa 8: Atribuir valores de atributo personalizados
+
+>[!NOTE]
+>
+>Este recurso está disponível para o **Adobe Commerce na nuvem ou no local** integrado ao Adobe Commerce Optimizer por meio do [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+
+Atributos de categoria são campos que descrevem categorias no catálogo. Por exemplo, uma categoria pode ter um subtítulo ou resumo. Os atributos disponíveis ao configurar uma categoria são determinados pela configuração da visualização de loja.
+Para obter mais informações sobre como criar e gerenciar esses atributos, consulte [Atributos da categoria](categories-attributes.md).
+
+1. Expandir ![Seletor de expansão](../assets/icon-display-expand.png) a seção **[!UICONTROL Custom Attributes]**.
+
+1. Insira ou selecione um valor para cada atributo:
+
+   - Digite texto em um [!UICONTROL Text Field] ou [!UICONTROL Text Area].
+   - Select `Yes` ou `No` para um atributo [!UICONTROL Yes/No].
+   - Insira ou selecione uma data para um atributo [!UICONTROL Date].
+
+1. Clique em **[!UICONTROL Save]**.
+
+## Etapa 9: concluir as configurações de design
 
 1. Expandir ![Seletor de expansão](../assets/icon-display-expand.png) a seção **[!UICONTROL Design]**.
 

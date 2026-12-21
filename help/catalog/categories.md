@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # Visão geral das categorias
 
 Antes de adicionar produtos ao catálogo, você deve estabelecer a estrutura básica de categorias do catálogo. Os produtos podem ser atribuídos a zero ou mais categorias. Normalmente, as categorias são criadas com antecedência, antes dos produtos serem adicionados ao catálogo. No entanto, você também pode adicionar categorias _rapidamente_ ao criar um produto. A estrutura de categoria do catálogo é refletida pelo menu principal — ou pela [navegação superior](navigation-top.md) — do armazenamento.
@@ -57,9 +55,11 @@ Antes de adicionar produtos ao catálogo, você deve estabelecer a estrutura bá
 >
 >Os administradores restritos não têm acesso às categorias raiz e não podem criar subcategorias, a menos que tenham acesso a todos os sites.
 
+Os atributos Categoria fornecem campos adicionais que você pode usar para descrever categorias no catálogo. Os atributos disponíveis ao configurar uma categoria são criados e gerenciados como parte da configuração de visualização de loja. Para saber mais, consulte [Atributos da categoria](categories-attributes.md).
+
 ## Solução de problemas de recursos
 
 Para obter ajuda com a solução de problemas de categoria, consulte os seguintes artigos da Base de conhecimento de suporte da Commerce:
 
-- [As alterações nas categorias não estão sendo salvas](https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
-- [O menu principal (Categorias) não é exibido em subpáginas com o recurso Fastly ativado](https://experienceleague.adobe.com/pt-br/docs/experience-cloud-kcs/kbarticles/ka-40708)
+- [As alterações nas categorias não estão sendo salvas](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
+- [O menu principal (Categorias) não é exibido em subpáginas com o recurso Fastly ativado](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40708)

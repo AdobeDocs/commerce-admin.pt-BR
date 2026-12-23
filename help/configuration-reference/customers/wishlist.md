@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '288'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -46,12 +46,13 @@ ht-degree: 3%
 
 ![Opções gerais](./assets/wishlist-general-options.png)<!-- zoom -->
 
-<!--[General Options](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
+<!--[General Options](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
 | Campo | [Escopo](../../getting-started/websites-stores-views.md#scope-settings) | Descrição |
 |--- |--- |--- |
 | [!UICONTROL Enabled] | Exibição da loja | Ativa o módulo da lista de desejos para sua loja. Opções: `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | Exibição da loja | Especifica a visibilidade das listas de desejos na barra lateral. <br/>Opções: `Yes` / `No` |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | Site | ![Adobe Commerce](../../assets/adobe-logo.svg) (somente Adobe Commerce as a Cloud Service) Determina se os compradores podem adicionar produtos indisponíveis às listas de desejos. Essa configuração afeta somente o comportamento da lista de desejos. Isso não altera a visibilidade do catálogo nem a escalabilidade do produto. Opções: `Yes` / `No` |
 | [!UICONTROL Enable Multiple Wish Lists] | Exibição da loja | ![Adobe Commerce](../../assets/adobe-logo.svg) (somente Adobe Commerce) Quando definido como `Yes`, permite que os clientes criem e mantenham várias listas de desejos. Opções: `Yes` / `No` |
 | [!UICONTROL Number of Multiple Wish Lists] | Exibição da loja | ![Adobe Commerce](../../assets/adobe-logo.svg) (somente Adobe Commerce) Se várias listas de desejos estiverem habilitadas, o determinará o número máximo de listas de desejos que os clientes podem ter associado à sua conta. |
 
@@ -61,7 +62,7 @@ ht-degree: 3%
 
 ![Opções de Compartilhamento](./assets/wishlist-share-options.png)<!-- zoom -->
 
-<!-- [Share Options](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
+<!-- [Share Options](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
 | Campo | [Escopo](../../getting-started/websites-stores-views.md#scope-settings) | Descrição |
 |--- |--- |--- |
@@ -76,7 +77,7 @@ ht-degree: 3%
 
 ![Link da Minha Lista de Desejos](./assets/wishlist-my-wishlist-link.png)<!-- zoom -->
 
-<!--[My Wish List Link](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
+<!--[My Wish List Link](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
 | Campo | [Escopo](../../getting-started/websites-stores-views.md#scope-settings) | Descrição |
 |--- |--- |--- |
